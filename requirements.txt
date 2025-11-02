@@ -1,0 +1,7 @@
+streamlit==1.39.0
+python-docx==1.1.2
+rapidfuzz==3.9.7
+# Add later when you’re ready for semantic AI:
+# sentence-transformers==3.0.1
+# Optional LLM (toggle later):
+# openai==1.51.0
